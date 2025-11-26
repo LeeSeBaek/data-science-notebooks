@@ -109,3 +109,6 @@ data/
 # libraries symlinks
 fastai
 wikiextractor/
+
+# Backend dependencies
+backend/node_modules
